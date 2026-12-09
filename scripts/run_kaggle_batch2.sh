@@ -57,7 +57,11 @@ wait "${PID_GPU1}"
 STATUS_GPU1=$?
 
 if [[ "${STATUS_GPU0}" -ne 0 || "${STATUS_GPU1}" -ne 0 ]]; then
-    echo "[batch2] Training failed (GPU0=${STATUS_GPU0}, GPU1=${STATUS_GPU1}). Check ${LOGS_DIR}."
+    echo "[batch2] Training failed (GPU0=${STATUS_GPU0}, GPU1=${STATUS_GPU1}). Tail of logs:"
+    for LOG_FILE in "${LOGS_DIR}"/*.log; do
+        echo "--- ${LOG_FILE} ---"
+        tail -n 30 "${LOG_FILE}" || true
+    done
     exit 1
 fi
 

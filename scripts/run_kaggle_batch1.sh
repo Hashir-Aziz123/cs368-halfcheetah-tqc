@@ -38,7 +38,11 @@ wait "${PID_GPU1}"
 STATUS_GPU1=$?
 
 if [[ "${STATUS_GPU0}" -ne 0 || "${STATUS_GPU1}" -ne 0 ]]; then
-    echo "[batch1] Training failed (GPU0=${STATUS_GPU0}, GPU1=${STATUS_GPU1}). Check ${LOGS_DIR}."
+    echo "[batch1] Training failed (GPU0=${STATUS_GPU0}, GPU1=${STATUS_GPU1}). Tail of logs:"
+    echo "--- Seed 0 (cuda:0) ---"
+    tail -n 40 "${LOGS_DIR}/tqc_base_seed0.log" || true
+    echo "--- Seed 1 (cuda:1) ---"
+    tail -n 40 "${LOGS_DIR}/tqc_base_seed1.log" || true
     exit 1
 fi
 
