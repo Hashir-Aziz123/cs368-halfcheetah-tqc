@@ -1,0 +1,44 @@
+# Hyperparameter sensitivity sweep overrides relative to configs/tqc_base.yaml.
+# Each sweep runs for 500,000 timesteps on a single seed to isolate the effect of
+# (1) optimizer learning rate and (2) TQC quantile truncation aggressiveness.
+
+sweeps:
+  lr_1e-4:
+    description: "Lower learning rate (1e-4 vs base 3e-4) to test convergence speed vs stability."
+    total_timesteps: 500000
+    evaluation:
+      eval_freq: 10000
+    checkpoint:
+      save_freq: 250000
+    algorithm:
+      learning_rate: 1.0e-4
+
+  lr_1e-3:
+    description: "Higher learning rate (1e-3 vs base 3e-4) to test instability and Q-divergence."
+    total_timesteps: 500000
+    evaluation:
+      eval_freq: 10000
+    checkpoint:
+      save_freq: 250000
+    algorithm:
+      learning_rate: 1.0e-3
+
+  drop_quantiles_0:
+    description: "No quantile truncation (drop=0 vs base 2); reduces TQC to distributional SAC."
+    total_timesteps: 500000
+    evaluation:
+      eval_freq: 10000
+    checkpoint:
+      save_freq: 250000
+    algorithm:
+      top_quantiles_to_drop_per_net: 0
+
+  drop_quantiles_5:
+    description: "Aggressive quantile truncation (drop=5 vs base 2) for stronger Q-pessimism."
+    total_timesteps: 500000
+    evaluation:
+      eval_freq: 10000
+    checkpoint:
+      save_freq: 250000
+    algorithm:
+      top_quantiles_to_drop_per_net: 5
