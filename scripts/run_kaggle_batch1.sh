@@ -64,18 +64,20 @@ for SEED in 0 1; do
         --device cuda:0
 done
 
-echo "[batch1] Recording presentation MP4 rollouts (random vs trained TQC)..."
-python src/evaluation/evaluate.py \
+echo "[batch1] Recording presentation MP4 rollouts (non-fatal if headless GL unavailable)..."
+MUJOCO_GL=osmesa python src/evaluation/evaluate.py \
     --mode video \
     --env-id HalfCheetah-v4 \
     --seed 0 \
-    --output "${OUTPUT_ROOT}/videos/random_policy.mp4"
+    --output "${OUTPUT_ROOT}/videos/random_policy.mp4" \
+    || echo "[batch1] Warning: headless video rendering skipped (record MP4s locally from downloaded checkpoints)."
 
-python src/evaluation/evaluate.py \
+MUJOCO_GL=osmesa python src/evaluation/evaluate.py \
     --mode video \
     --run-dir "${RUNS_DIR}/tqc_base_seed0" \
     --seed 0 \
     --device cuda:0 \
-    --output "${OUTPUT_ROOT}/videos/tqc_seed0_nominal.mp4"
+    --output "${OUTPUT_ROOT}/videos/tqc_seed0_nominal.mp4" \
+    || echo "[batch1] Warning: headless video rendering skipped (record MP4s locally from downloaded checkpoints)."
 
 echo "[batch1] Completed successfully."
