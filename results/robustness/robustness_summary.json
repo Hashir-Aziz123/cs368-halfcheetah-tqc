@@ -1,0 +1,268 @@
+{
+  "env_id": "HalfCheetah-v4",
+  "run_dirs": [
+    "results\\runs\\tqc_base_seed0",
+    "results\\runs\\tqc_base_seed1",
+    "results\\runs\\tqc_base_seed2"
+  ],
+  "scales": [
+    0.7,
+    0.85,
+    1.0,
+    1.15,
+    1.3
+  ],
+  "n_episodes": 10,
+  "results": [
+    {
+      "mass_scale": 0.7,
+      "friction_scale": 0.7,
+      "n_runs": 3,
+      "mean_reward": 10950.623108,
+      "std_across_runs": 111.64996824633515,
+      "mean_episode_std": 559.0990108403727,
+      "mean_retention_pct": 89.84541246563276,
+      "std_retention_pct": 1.9446024266211097
+    },
+    {
+      "mass_scale": 0.7,
+      "friction_scale": 0.85,
+      "n_runs": 3,
+      "mean_reward": 11001.9111443,
+      "std_across_runs": 76.80004159294408,
+      "mean_episode_std": 455.8796787812292,
+      "mean_retention_pct": 90.26120673397368,
+      "std_retention_pct": 1.5770117091280298
+    },
+    {
+      "mass_scale": 0.7,
+      "friction_scale": 1.0,
+      "n_runs": 3,
+      "mean_reward": 10688.8066524,
+      "std_across_runs": 270.2728763294916,
+      "mean_episode_std": 732.4627193146113,
+      "mean_retention_pct": 87.72650006879525,
+      "std_retention_pct": 3.559399593460266
+    },
+    {
+      "mass_scale": 0.7,
+      "friction_scale": 1.15,
+      "n_runs": 3,
+      "mean_reward": 9720.155866366667,
+      "std_across_runs": 1731.072335897484,
+      "mean_episode_std": 1306.228119996558,
+      "mean_retention_pct": 79.98421585455017,
+      "std_retention_pct": 15.368988414045024
+    },
+    {
+      "mass_scale": 0.7,
+      "friction_scale": 1.3,
+      "n_runs": 3,
+      "mean_reward": 9901.798644166667,
+      "std_across_runs": 542.7267540548045,
+      "mean_episode_std": 1600.3271897274847,
+      "mean_retention_pct": 81.24262346035415,
+      "std_retention_pct": 4.745910689162558
+    },
+    {
+      "mass_scale": 0.85,
+      "friction_scale": 0.7,
+      "n_runs": 3,
+      "mean_reward": 12008.578391133333,
+      "std_across_runs": 204.21197261829826,
+      "mean_episode_std": 471.44062351643566,
+      "mean_retention_pct": 98.5116955291797,
+      "std_retention_pct": 1.9147379569628316
+    },
+    {
+      "mass_scale": 0.85,
+      "friction_scale": 0.85,
+      "n_runs": 3,
+      "mean_reward": 12066.750140266668,
+      "std_across_runs": 232.8566862283027,
+      "mean_episode_std": 660.1524873871407,
+      "mean_retention_pct": 98.99089511329521,
+      "std_retention_pct": 2.214014367549709
+    },
+    {
+      "mass_scale": 0.85,
+      "friction_scale": 1.0,
+      "n_runs": 3,
+      "mean_reward": 12227.830969633333,
+      "std_across_runs": 382.6721612364584,
+      "mean_episode_std": 197.13739293259823,
+      "mean_retention_pct": 100.2653253136143,
+      "std_retention_pct": 1.3303583587417962
+    },
+    {
+      "mass_scale": 0.85,
+      "friction_scale": 1.15,
+      "n_runs": 3,
+      "mean_reward": 12198.3682699,
+      "std_across_runs": 292.08539861635643,
+      "mean_episode_std": 120.06399526827836,
+      "mean_retention_pct": 100.03725399404725,
+      "std_retention_pct": 0.6140315249120977
+    },
+    {
+      "mass_scale": 0.85,
+      "friction_scale": 1.3,
+      "n_runs": 3,
+      "mean_reward": 11776.7559604,
+      "std_across_runs": 460.2472854846726,
+      "mean_episode_std": 875.1053897656224,
+      "mean_retention_pct": 96.67502268737132,
+      "std_retention_pct": 5.210047375152928
+    },
+    {
+      "mass_scale": 1.0,
+      "friction_scale": 0.7,
+      "n_runs": 3,
+      "mean_reward": 12209.344937133334,
+      "std_across_runs": 261.458131241743,
+      "mean_episode_std": 97.91188293088634,
+      "mean_retention_pct": 100.13164989671667,
+      "std_retention_pct": 0.2953988933974171
+    },
+    {
+      "mass_scale": 1.0,
+      "friction_scale": 0.85,
+      "n_runs": 3,
+      "mean_reward": 12207.053436566666,
+      "std_across_runs": 237.75595407569438,
+      "mean_episode_std": 103.06813558031017,
+      "mean_retention_pct": 100.11652759499081,
+      "std_retention_pct": 0.12081870571635461
+    },
+    {
+      "mass_scale": 1.0,
+      "friction_scale": 1.0,
+      "n_runs": 3,
+      "mean_reward": 12192.716113133334,
+      "std_across_runs": 230.0787668103959,
+      "mean_episode_std": 130.2461939859854,
+      "mean_retention_pct": 100.0,
+      "std_retention_pct": 0.0
+    },
+    {
+      "mass_scale": 1.0,
+      "friction_scale": 1.15,
+      "n_runs": 3,
+      "mean_reward": 11783.480927899998,
+      "std_across_runs": 340.8665313459807,
+      "mean_episode_std": 1328.957226296245,
+      "mean_retention_pct": 96.71510397599748,
+      "std_retention_pct": 4.243054308463145
+    },
+    {
+      "mass_scale": 1.0,
+      "friction_scale": 1.3,
+      "n_runs": 3,
+      "mean_reward": 12132.1306844,
+      "std_across_runs": 307.2142045154918,
+      "mean_episode_std": 129.739084954618,
+      "mean_retention_pct": 99.4912831733637,
+      "std_retention_pct": 0.6673578842732365
+    },
+    {
+      "mass_scale": 1.15,
+      "friction_scale": 0.7,
+      "n_runs": 3,
+      "mean_reward": 10980.970346733333,
+      "std_across_runs": 138.37125271572137,
+      "mean_episode_std": 156.794856622585,
+      "mean_retention_pct": 90.08289524705363,
+      "std_retention_pct": 1.4855417102001802
+    },
+    {
+      "mass_scale": 1.15,
+      "friction_scale": 0.85,
+      "n_runs": 3,
+      "mean_reward": 10885.995830533333,
+      "std_across_runs": 162.06366226025972,
+      "mean_episode_std": 235.56728244400583,
+      "mean_retention_pct": 89.31215232864749,
+      "std_retention_pct": 2.0331260841898238
+    },
+    {
+      "mass_scale": 1.15,
+      "friction_scale": 1.0,
+      "n_runs": 3,
+      "mean_reward": 10941.932928499999,
+      "std_across_runs": 179.767728753802,
+      "mean_episode_std": 175.19057469521064,
+      "mean_retention_pct": 89.745842641506,
+      "std_retention_pct": 0.28849819379393526
+    },
+    {
+      "mass_scale": 1.15,
+      "friction_scale": 1.15,
+      "n_runs": 3,
+      "mean_reward": 10739.312812233335,
+      "std_across_runs": 28.248878668279474,
+      "mean_episode_std": 270.88236135605354,
+      "mean_retention_pct": 88.10824064033166,
+      "std_retention_pct": 1.522957287076209
+    },
+    {
+      "mass_scale": 1.15,
+      "friction_scale": 1.3,
+      "n_runs": 3,
+      "mean_reward": 10366.455958533334,
+      "std_across_runs": 57.905275595948886,
+      "mean_episode_std": 718.3509268331841,
+      "mean_retention_pct": 85.05996571121968,
+      "std_retention_pct": 2.034842214262822
+    },
+    {
+      "mass_scale": 1.3,
+      "friction_scale": 0.7,
+      "n_runs": 3,
+      "mean_reward": 8221.569383333333,
+      "std_across_runs": 250.43380705980644,
+      "mean_episode_std": 402.1735797012503,
+      "mean_retention_pct": 67.44743022094269,
+      "std_retention_pct": 2.2181101667822953
+    },
+    {
+      "mass_scale": 1.3,
+      "friction_scale": 0.85,
+      "n_runs": 3,
+      "mean_reward": 8118.603398866667,
+      "std_across_runs": 310.0160447665762,
+      "mean_episode_std": 312.27795344493444,
+      "mean_retention_pct": 66.57253118706659,
+      "std_retention_pct": 1.804978498395412
+    },
+    {
+      "mass_scale": 1.3,
+      "friction_scale": 1.0,
+      "n_runs": 3,
+      "mean_reward": 7881.3100011999995,
+      "std_across_runs": 248.78356048810747,
+      "mean_episode_std": 468.73235681865634,
+      "mean_retention_pct": 64.65742684509372,
+      "std_retention_pct": 2.2315362469901743
+    },
+    {
+      "mass_scale": 1.3,
+      "friction_scale": 1.15,
+      "n_runs": 3,
+      "mean_reward": 7516.406836466667,
+      "std_across_runs": 388.9737061818714,
+      "mean_episode_std": 389.74723480613847,
+      "mean_retention_pct": 61.613702748068015,
+      "std_retention_pct": 2.215313545566596
+    },
+    {
+      "mass_scale": 1.3,
+      "friction_scale": 1.3,
+      "n_runs": 3,
+      "mean_reward": 7384.673258966667,
+      "std_across_runs": 532.0605954739989,
+      "mean_episode_std": 399.6402041552513,
+      "mean_retention_pct": 60.50851694928871,
+      "std_retention_pct": 3.3053239299085106
+    }
+  ]
+}

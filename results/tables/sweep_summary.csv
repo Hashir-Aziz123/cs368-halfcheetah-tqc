@@ -1,0 +1,7 @@
+Group,Configuration,Max Timesteps,Final Return,Peak Return
+Learning Rate Sensitivity,lr = 1e-4,500000,10020.3625724,10075.762136300002
+Learning Rate Sensitivity,lr = 3e-4 (Base),500000,10567.185943400002,10598.845526199999
+Learning Rate Sensitivity,lr = 1e-3,500000,10915.264912,11116.1889536
+Quantile Truncation Sensitivity,drop = 0 (Dist. SAC),500000,11720.0797961,11720.0797961
+Quantile Truncation Sensitivity,drop = 2 (Base TQC),500000,10567.185943400002,10598.845526199999
+Quantile Truncation Sensitivity,drop = 5 (Pessimistic),500000,11019.7832731,11019.7832731

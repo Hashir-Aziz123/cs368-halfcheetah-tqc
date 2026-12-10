@@ -236,9 +236,9 @@ def plot_training_diagnostics(base_runs: List[Path], output_path: Path) -> None:
         return
 
     metrics = [
-        ("train/critic_loss", "Critic Loss (Quantile Huber)", PALETTE["vermilion"]),
-        ("train/actor_loss", "Actor Loss", PALETTE["blue"]),
-        ("train/ent_coef", "Entropy Coefficient (alpha)", PALETTE["green"]),
+        ("train/critic_loss", "Critic Loss (Quantile Huber)", PALETTE["vermilion"], True),
+        ("train/actor_loss", "Actor Loss", PALETTE["blue"], False),
+        ("train/ent_coef", "Entropy Coefficient (alpha)", PALETTE["green"], True),
     ]
     available_metrics = [
         m for m in metrics if any(m[0] in df.columns and df[m[0]].notna().any() for df in progress_dfs)
@@ -254,7 +254,7 @@ def plot_training_diagnostics(base_runs: List[Path], output_path: Path) -> None:
     if len(available_metrics) == 1:
         axes = [axes]
 
-    for ax, (col, title, color) in zip(axes, available_metrics):
+    for ax, (col, title, color, use_log) in zip(axes, available_metrics):
         divisor = _format_timesteps_axis(ax, max_step)
         valid_dfs = [df for df in progress_dfs if col in df.columns and df[col].notna().any()]
         for df in valid_dfs:
@@ -272,11 +272,14 @@ def plot_training_diagnostics(base_runs: List[Path], output_path: Path) -> None:
         if len(grid_x) > 0:
             ax.plot(grid_x / divisor, mean_y, color=color, linewidth=2.0)
             if len(valid_dfs) > 1:
+                lower = np.maximum(mean_y - std_y, 1e-8) if use_log else mean_y - std_y
                 ax.fill_between(
-                    grid_x / divisor, mean_y - std_y, mean_y + std_y, color=color, alpha=0.2
+                    grid_x / divisor, lower, mean_y + std_y, color=color, alpha=0.2
                 )
+        if use_log:
+            ax.set_yscale("log")
         ax.set_title(title)
-        ax.set_ylabel(col.split("/")[-1])
+        ax.set_ylabel(f"{col.split('/')[-1]} (log)" if use_log else col.split("/")[-1])
 
     fig.suptitle("TQC Optimization Diagnostics (HalfCheetah-v4)", fontweight="bold", y=1.02)
     fig.tight_layout()
